@@ -42,6 +42,38 @@
 
 Удаление: **Параметры → Приложения → Dynaland**.
 
+## 🔌 Подключение Claude и Codex
+
+Отдельных настроек нет: программа сама находит вход, который уже есть на компьютере. Нужен вход именно в консольной версии (CLI), одного входа в приложении Claude мало.
+
+**Claude** (подписка Pro или Max). Выполни в PowerShell по очереди:
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+```powershell
+claude auth login
+```
+
+**Codex** (аккаунт ChatGPT, нужен [Node.js](https://nodejs.org)):
+
+```powershell
+npm install -g @openai/codex
+```
+
+```powershell
+codex login
+```
+
+Открой панель: на карточке появятся проценты. Обычно это занимает несколько секунд, максимум 5 минут. Если на карточке написано **«нажми, чтобы войти»**, нажми на неё и заверши вход в браузере.
+
+Уведомления «готов» и «ждёт ответа» приходят от сессий Claude Code и Codex на этом ПК. Обычный чат в приложении их не даёт.
+
+Другой агент добавляется карточкой, см. **«Как добавить свой ИИ»** ниже. Для него доступны открытие по клику и лимиты из твоей команды, уведомлений нет.
+
+---
+
 ## 🎛️ Управление
 
 | Действие | Результат |
@@ -69,6 +101,7 @@
 | 🌀 Карточка Codex | Показать или скрыть |
 | 🔁 В свёрнутом лимит Codex | Вместо лимита Claude |
 | ➕ Свои ИИ | Файл со своими карточками |
+| ⬆️ Проверить обновления | Проверяет и ставит новую версию |
 | 🚪 Выход | Закрыть программу |
 
 </details>
@@ -126,6 +159,8 @@ A dynamic notch for Windows 11: music, AI limits, batteries and notifications in
 | ⚡ **Fast start** | Launches right at Windows sign-in |
 
 **Install:** download `Dynaland-Setup.exe` from [releases](../../releases/latest), run it, choose "Yes". No admin rights needed. The file is not signed: choose **More info → Run anyway** if Windows warns you.
+
+**Connect Claude / Codex:** sign in with the CLI and Dynaland picks it up by itself. Claude (Pro or Max): `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`. Codex (ChatGPT account, needs Node.js): `npm install -g @openai/codex`, then `codex login`. Signing in to the desktop app alone is not enough. Notifications come from Claude Code and Codex sessions on this PC. Other agents can be added as custom cards (no notifications).
 
 **Controls:** hover to open, right-click for settings, `Ctrl` + `Alt` + `D` to toggle the panel.
 
