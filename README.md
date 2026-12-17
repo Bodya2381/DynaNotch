@@ -23,7 +23,7 @@
 | | |
 |---|---|
 | 🎵 **Музыка** | Обложка, пауза, переключение треков, эквалайзер |
-| 🤖 **Лимиты ИИ** | Claude и Codex: проценты и время до сброса, свои карточки |
+| 🤖 **Лимиты ИИ** | Claude и Codex: проценты и время до сброса, предупреждение на 80% и 95%, свои карточки |
 | 🔔 **Уведомления** | «Claude готов» и «ждёт ответа», клик открывает приложение |
 | 🔋 **Заряд** | Ноутбук, мышка, наушники |
 | 🔊 **Звук и яркость** | HUD в стиле iOS, переключение выхода одной кнопкой |
@@ -102,6 +102,7 @@ codex login
 | 🔁 В свёрнутом лимит Codex | Вместо лимита Claude |
 | ➕ Свои ИИ | Файл со своими карточками |
 | ⬆️ Проверить обновления | Проверяет и ставит новую версию |
+| 🇬🇧 Английский интерфейс | Надписи в настройках на английском |
 | 🚪 Выход | Закрыть программу |
 
 </details>
@@ -131,7 +132,9 @@ Gemini | https://gemini.google.com
 
 - Для лимитов программа читает твой вход Claude и Codex на этом ПК и отправляет запрос только в Anthropic и OpenAI.
 - Уведомления берутся из локальных логов этих программ, текст сообщений не сохраняется.
-- Для погоды используется местоположение из Windows и сервис open-meteo.
+- Для погоды используется местоположение из Windows, округлённое примерно до 1 км, и сервис open-meteo.
+- Проверка обновлений: раз в 6 часов программа запрашивает `latest.json` и установщик с GitHub. Больше ничего не отправляется.
+- Других сетевых запросов нет. Заряд мышки и наушников читается с устройств напрямую.
 
 </details>
 
@@ -139,7 +142,7 @@ Gemini | https://gemini.google.com
 
 ## 🇬🇧 English
 
-A dynamic notch for Windows 11: music, AI limits, batteries and notifications in a cutout at the top of your screen. The interface is in Russian.
+A dynamic notch for Windows 11: music, AI limits, batteries and notifications in a cutout at the top of your screen. The interface is in Russian by default; an English switch is in settings (the notices are still Russian).
 
 <details>
 <summary><b>Read more</b></summary>
@@ -164,6 +167,6 @@ A dynamic notch for Windows 11: music, AI limits, batteries and notifications in
 
 **Controls:** hover to open, right-click for settings, `Ctrl` + `Alt` + `D` to toggle the panel.
 
-**Privacy:** AI limits use your own sign-in on this PC and are requested only from Anthropic and OpenAI. Message text from local logs is not stored. Weather uses your Windows location and open-meteo.
+**Privacy:** AI limits use your own sign-in on this PC and are requested only from Anthropic and OpenAI. Message text from local logs is not stored. Weather uses your Windows location, rounded to about 1 km, and open-meteo. Update checks ask GitHub every 6 hours for `latest.json` and the setup. Nothing else is sent. Mouse and headphone batteries are read from the devices directly.
 
 </details>
