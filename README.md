@@ -25,7 +25,11 @@
 | 🎵 **Музыка** | Обложка, пауза, переключение треков, эквалайзер |
 | 🤖 **Лимиты ИИ** | Claude и Codex: проценты и время до сброса, предупреждение на 80% и 95%, свои карточки |
 | 🔔 **Уведомления** | «Claude готов» и «ждёт ответа», клик открывает приложение |
-| 🔋 **Заряд** | Ноутбук, мышка, наушники |
+| ❓ **Вопросы Claude** | Вопрос с 2–3 вариантами приходит в вырез кнопками: нажми, и ответ уйдёт в Claude |
+| 📞 **Звонки Telegram** | Карточка звонка: принять, отклонить, микрофон, демонстрация экрана |
+| ⬇️ **Загрузки** | Сколько скачано, осталось, скорость и папка |
+| 📋 **Буфер и заряд** | «Скопирован текст» и «Заряжено 100%» |
+| 🔋 **Заряд** | Ноутбук, мышка, клавиатура, наушники |
 | 🔊 **Звук и яркость** | HUD в стиле iOS, переключение выхода одной кнопкой |
 | 🌤️ **Погода** | Прямо в открытой панели |
 | 🔴 **Приватность** | Точка, когда работают микрофон или камера |
@@ -79,7 +83,7 @@ codex login
 | Действие | Результат |
 |---|---|
 | 🖱️ Навести на вырез | Открыть панель |
-| 🖱️ Правый клик по вырезу | Настройки |
+| ⚙️ Шестерёнка в открытой панели | Настройки |
 | ⌨️ `Ctrl` + `Alt` + `D` | Открыть или закрыть панель |
 | 👆 Клик по карточке ИИ | Открыть это приложение |
 
@@ -131,7 +135,9 @@ Gemini | https://gemini.google.com
 <br>
 
 - Для лимитов программа читает твой вход Claude и Codex на этом ПК и отправляет запрос только в Anthropic и OpenAI.
-- Уведомления берутся из локальных логов этих программ, текст сообщений не сохраняется.
+- Уведомления берутся из локальных логов этих программ. Текст сообщений не сохраняется; единственное исключение: вопрос Claude с вариантами ответа держится в памяти, пока он открыт.
+- Буфер обмена: показывается только тип (текст, файл, картинка), содержимое не читается.
+- Загрузки: программа смотрит папку «Загрузки» и копию истории браузера (на минуту, затем удаляет), чтобы узнать размер файла.
 - Для погоды используется местоположение из Windows, округлённое примерно до 1 км, и сервис open-meteo.
 - Проверка обновлений: раз в 6 часов программа запрашивает `latest.json` и установщик с GitHub. Больше ничего не отправляется.
 - Других сетевых запросов нет. Заряд мышки и наушников читается с устройств напрямую.
@@ -165,8 +171,8 @@ A dynamic notch for Windows 11: music, AI limits, batteries and notifications in
 
 **Connect Claude / Codex:** sign in with the CLI and DynaNotch picks it up by itself. Claude (Pro or Max): `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`. Codex (ChatGPT account, needs Node.js): `npm install -g @openai/codex`, then `codex login`. Signing in to the desktop app alone is not enough. Notifications come from Claude Code and Codex sessions on this PC. Other agents can be added as custom cards (no notifications).
 
-**Controls:** hover to open, right-click for settings, `Ctrl` + `Alt` + `D` to toggle the panel.
+**Controls:** hover to open, the gear in the open panel for settings, `Ctrl` + `Alt` + `D` to toggle the panel.
 
-**Privacy:** AI limits use your own sign-in on this PC and are requested only from Anthropic and OpenAI. Message text from local logs is not stored. Weather uses your Windows location, rounded to about 1 km, and open-meteo. Update checks ask GitHub every 6 hours for `latest.json` and the setup. Nothing else is sent. Mouse and headphone batteries are read from the devices directly.
+**Privacy:** AI limits use your own sign-in on this PC and are requested only from Anthropic and OpenAI. Message text from local logs is not stored (only an open Claude question with its answers is held in memory). The clipboard is never read, only its kind is shown. Weather uses your Windows location, rounded to about 1 km, and open-meteo. Update checks ask GitHub every 6 hours for `latest.json` and the setup. Nothing else is sent. Mouse and headphone batteries are read from the devices directly.
 
 </details>
