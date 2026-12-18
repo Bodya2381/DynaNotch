@@ -34,13 +34,13 @@
 
 ## 📦 Установка
 
-1. Скачай `Dynaland-Setup.exe` из [релизов](../../releases/latest) и запусти.
+1. Скачай `DynaNotch-Setup.exe` из [релизов](../../releases/latest) и запусти.
 2. Нажми «Да». Готово.
 
 > [!NOTE]
 > Файл не подписан. Если Windows предупредит, нажми **Подробнее → Выполнить в любом случае**.
 
-Удаление: **Параметры → Приложения → Dynaland**.
+Удаление: **Параметры → Приложения → DynaNotch**.
 
 ## 🔌 Подключение Claude и Codex
 
@@ -161,9 +161,9 @@ A dynamic notch for Windows 11: music, AI limits, batteries and notifications in
 | 🌐 **Browser** | Shrinks to a thin strip, so tabs stay free |
 | ⚡ **Fast start** | Launches right at Windows sign-in |
 
-**Install:** download `Dynaland-Setup.exe` from [releases](../../releases/latest), run it, choose "Yes". No admin rights needed. The file is not signed: choose **More info → Run anyway** if Windows warns you.
+**Install:** download `DynaNotch-Setup.exe` from [releases](../../releases/latest), run it, choose "Yes". No admin rights needed. The file is not signed: choose **More info → Run anyway** if Windows warns you.
 
-**Connect Claude / Codex:** sign in with the CLI and Dynaland picks it up by itself. Claude (Pro or Max): `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`. Codex (ChatGPT account, needs Node.js): `npm install -g @openai/codex`, then `codex login`. Signing in to the desktop app alone is not enough. Notifications come from Claude Code and Codex sessions on this PC. Other agents can be added as custom cards (no notifications).
+**Connect Claude / Codex:** sign in with the CLI and DynaNotch picks it up by itself. Claude (Pro or Max): `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`. Codex (ChatGPT account, needs Node.js): `npm install -g @openai/codex`, then `codex login`. Signing in to the desktop app alone is not enough. Notifications come from Claude Code and Codex sessions on this PC. Other agents can be added as custom cards (no notifications).
 
 **Controls:** hover to open, right-click for settings, `Ctrl` + `Alt` + `D` to toggle the panel.
 
