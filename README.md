@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🖤 Dynaland
+# 🖤 DynaNotch (dynamic notch)
 
 **Динамический нотч для Windows 11**
 
@@ -10,7 +10,7 @@
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Без прав админа](https://img.shields.io/badge/без_прав_админа-2ea44f?style=for-the-badge)
 
-### [⬇️ Скачать Dynaland](../../releases/latest)
+### [⬇️ Скачать DynaNotch](../../releases/latest)
 
 [🇷🇺 Русский](#-возможности) • [🇬🇧 English](#-english)
 
