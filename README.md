@@ -23,7 +23,7 @@
 | | |
 |---|---|
 | 🎵 **Музыка** | Обложка, пауза, переключение треков, эквалайзер |
-| 🤖 **Лимиты ИИ** | Claude и Codex: проценты и время до сброса, предупреждение на 80% и 95%, свои карточки |
+| 🤖 **Лимиты ИИ** | Claude, Codex и Antigravity: проценты и время до сброса, предупреждение на 80% и 95%, свои карточки |
 | 🔔 **Уведомления** | «Claude готов» и «ждёт ответа», клик открывает приложение |
 | ❓ **Вопросы Claude** | Вопрос с 2–3 вариантами приходит в вырез кнопками: нажми, и ответ уйдёт в Claude |
 | 📞 **Звонки Telegram** | Карточка звонка: принять, отклонить, микрофон, демонстрация экрана |
@@ -46,7 +46,7 @@
 
 Удаление: **Параметры → Приложения → DynaNotch**.
 
-## 🔌 Подключение Claude и Codex
+## 🔌 Подключение Claude, Codex и Antigravity
 
 Отдельных настроек нет: программа сама находит вход, который уже есть на компьютере. Нужен вход именно в консольной версии (CLI), одного входа в приложении Claude мало.
 
@@ -69,6 +69,18 @@ npm install -g @openai/codex
 ```powershell
 codex login
 ```
+
+**Antigravity** (аккаунт Google, консольная версия `agy`):
+
+```powershell
+irm https://antigravity.google/cli/install.ps1 | iex
+```
+
+```powershell
+agy login
+```
+
+Лимиты программа спрашивает у самого `agy` (`agy usage --json`), токены Antigravity она не читает.
 
 Открой панель: на карточке появятся проценты. Обычно это занимает несколько секунд, максимум 5 минут. Если на карточке написано **«нажми, чтобы войти»**, нажми на неё и заверши вход в браузере.
 
@@ -102,8 +114,7 @@ codex login
 | 📏 Узкий вырез | Короче в свёрнутом виде |
 | 🤖 Лимиты ИИ | Кольцо в вырезе и карточки в панели |
 | ✴️ Карточка Claude | Показать или скрыть |
-| 🌀 Карточка Codex | Показать или скрыть |
-| 🔁 В свёрнутом лимит Codex | Вместо лимита Claude |
+| 🤖 Лимиты ИИ… | Страница с плитками Claude, Codex и Antigravity: включай нужные карточки и выбирай, чей лимит виден в свёрнутом вырезе |
 | ➕ Свои ИИ | Файл со своими карточками |
 | ⬆️ Проверить обновления | Проверяет и ставит новую версию |
 | 🇬🇧 Английский интерфейс | Надписи в настройках на английском |
@@ -134,7 +145,7 @@ Gemini | https://gemini.google.com
 
 <br>
 
-- Для лимитов программа читает твой вход Claude и Codex на этом ПК и отправляет запрос только в Anthropic и OpenAI.
+- Для лимитов программа читает твой вход Claude и Codex на этом ПК и отправляет запрос только в Anthropic и OpenAI; лимиты Antigravity даёт его же `agy`.
 - Уведомления берутся из локальных логов этих программ. Текст сообщений не сохраняется; единственное исключение: вопрос Claude с вариантами ответа держится в памяти, пока он открыт.
 - Буфер обмена: показывается только тип (текст, файл, картинка), содержимое не читается.
 - Загрузки: программа смотрит папку «Загрузки» и копию истории браузера (на минуту, затем удаляет), чтобы узнать размер файла.
@@ -158,7 +169,7 @@ A dynamic notch for Windows 11: music, AI limits, batteries and notifications in
 | | |
 |---|---|
 | 🎵 **Music** | Cover art, pause, track switching, equalizer |
-| 🤖 **AI limits** | Claude and Codex usage and reset time, custom cards |
+| 🤖 **AI limits** | Claude, Codex and Antigravity usage and reset time, custom cards; pick the cards and the collapsed-notch limit on the AI limits page in settings |
 | 🔔 **Notifications** | "Done" and "waiting for you", click to open the app |
 | 🔋 **Battery** | Laptop, mouse, headphones |
 | 🔊 **Sound and brightness** | iOS-style HUD, one-button output switching |
@@ -169,7 +180,7 @@ A dynamic notch for Windows 11: music, AI limits, batteries and notifications in
 
 **Install:** download `DynaNotch-Setup.exe` from [releases](../../releases/latest), run it, choose "Yes". No admin rights needed. The file is not signed: choose **More info → Run anyway** if Windows warns you.
 
-**Connect Claude / Codex:** sign in with the CLI and DynaNotch picks it up by itself. Claude (Pro or Max): `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`. Codex (ChatGPT account, needs Node.js): `npm install -g @openai/codex`, then `codex login`. Signing in to the desktop app alone is not enough. Notifications come from Claude Code and Codex sessions on this PC. Other agents can be added as custom cards (no notifications).
+**Connect Claude / Codex / Antigravity:** sign in with the CLI and DynaNotch picks it up by itself. Claude (Pro or Max): `irm https://claude.ai/install.ps1 | iex`, then `claude auth login`. Codex (ChatGPT account, needs Node.js): `npm install -g @openai/codex`, then `codex login`. Antigravity (Google account): `irm https://antigravity.google/cli/install.ps1 | iex`, then `agy login`; limits come from `agy usage --json`. Signing in to the desktop app alone is not enough. Notifications come from Claude Code and Codex sessions on this PC. Other agents can be added as custom cards (no notifications).
 
 **Controls:** hover to open, the gear in the open panel for settings, `Ctrl` + `Alt` + `D` to toggle the panel.
 
